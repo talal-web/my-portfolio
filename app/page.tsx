@@ -4,10 +4,16 @@ import FeaturedProjects from "@/components/FeaturedProjects";
 
 export default function Home() {
   return (
-    <>
+    <main className="overflow-hidden bg-background">
       <Hero />
-      <SkillsSnapshot />
-      <FeaturedProjects />
-    </>
+
+      <section id="skills">
+        <SkillsSnapshot />
+      </section>
+
+      <section id="projects">
+        <FeaturedProjects />
+      </section>
+    </main>
   );
 }

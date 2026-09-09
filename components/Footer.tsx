@@ -5,25 +5,29 @@ import { Github, Linkedin, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-400 py-10 mt-20">
+    <footer className="bg-card border-t border-border text-muted py-10 mt-20">
       <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
         {/* Branding */}
         <div className="text-center md:text-left">
-          <h2 className="text-2xl font-bold text-purple-500 mb-2">
-            Talal Malik
-          </h2>
+          <h2 className="text-2xl font-bold text-primary mb-2">Talal Malik</h2>
           <p className="text-sm">Full-Stack Web Developer</p>
         </div>
 
         {/* Navigation Links */}
         <div className="flex gap-6">
-          <Link href="/" className="hover:text-white transition-colors">
+          <Link href="/" className="hover:text-primary transition-colors">
             Home
           </Link>
-          <Link href="/projects" className="hover:text-white transition-colors">
+          <Link
+            href="/projects"
+            className="hover:text-primary transition-colors"
+          >
             Projects
           </Link>
-          <Link href="/contact" className="hover:text-white transition-colors">
+          <Link
+            href="/contact"
+            className="hover:text-primary transition-colors"
+          >
             Contact
           </Link>
         </div>
@@ -34,7 +38,7 @@ export default function Footer() {
             href="https://github.com/talal-web"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-white transition-colors"
+            className="hover:text-primary transition-colors"
             aria-label="GitHub"
           >
             <Github className="w-5 h-5" />
@@ -44,7 +48,7 @@ export default function Footer() {
             href="https://www.linkedin.com/in/talal-malik-522406373"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-white transition-colors"
+            className="hover:text-primary transition-colors"
             aria-label="LinkedIn"
           >
             <Linkedin className="w-5 h-5" />
@@ -52,7 +56,7 @@ export default function Footer() {
 
           <a
             href="mailto:codebytalal@gmail.com"
-            className="hover:text-white transition-colors"
+            className="hover:text-primary transition-colors"
             aria-label="Email"
           >
             <Mail className="w-5 h-5" />
@@ -61,7 +65,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom Copyright */}
-      <div className="mt-8 text-center text-gray-500 text-sm">
+      <div className="mt-8 text-center text-muted text-sm">
         &copy; {new Date().getFullYear()} Talal Malik. All rights reserved.
       </div>
     </footer>

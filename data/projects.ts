@@ -1,8 +1,42 @@
 export const projects = [
   {
     id: 1,
+    name: "Security Management System",
+    slug: "security-management-system",
+    category: "Full Stack",
+    description:
+      "A full-stack security workforce management platform for employees, attendance, locations, payroll, and administrative operations.",
+    longDescription:
+      "The Security Management System is a full-stack business application built to streamline security company operations through a centralized management platform. It provides role-based dashboards, employee management, attendance tracking, sector and location management, payroll processing, salary history, advances, fines, deductions, and reporting. The system includes secure authentication, REST APIs, MongoDB data management, Cloudinary uploads, automated payroll calculations, and responsive administrative interfaces. Built with Next.js, TypeScript, Node.js, Express.js, MongoDB, and Tailwind CSS, the platform is designed for real-world operational workflows, scalability, and maintainability.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs",
+      "JWT",
+      "Cloudinary",
+      "TanStack Query",
+      "Redux Toolkit",
+    ],
+    thumbnail: "/projects/security/security-main.jpg",
+    images: [
+      "/projects/security/security-1.jpg",
+      "/projects/security/security-2.jpg",
+      "/projects/security/security-3.jpg",
+      "/projects/security/security-4.jpg",
+      "/projects/security/security-5.jpg",
+    ],
+    githubUrl: "https://github.com/talal-web/security-app",
+  },
+  {
+    id: 2,
     name: "College Management System",
     slug: "college-management-system",
+    category: "Full Stack",
     description:
       "A full-stack system for managing students, assignments, events, and academic records.",
     longDescription:
@@ -29,9 +63,10 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
     name: "E-Commerce Platform",
     slug: "ecommerce-platform",
+    category: "Frontend",
     description:
       "A responsive Amazon-inspired e-commerce frontend with modern UI components.",
     longDescription:
@@ -47,9 +82,10 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     name: "Hotel Website",
     slug: "hotel-website",
+    category: "Frontend",
     description:
       "A modern and responsive hotel website with booking interface and gallery.",
     longDescription:

@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 import { notFound } from "next/navigation";
 
 type Props = {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 };
 
 // ✅ Make the server component async
