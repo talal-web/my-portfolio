@@ -30,7 +30,7 @@ export const projects = [
       "/projects/security/security-4.jpg",
       "/projects/security/security-5.jpg",
     ],
-    githubUrl: "https://github.com/talal-web/security-app",
+    githubUrl: "https://github.com/talal-web/security-system",
   },
   {
     id: 2,
