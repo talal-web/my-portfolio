@@ -82,7 +82,12 @@ function proficiencyLabel(level: number) {
   return "Familiar";
 }
 
-export default function SkillsSnapshot() {
+export default function SkillsSnapshot({
+  headingLevel = "h2",
+}: {
+  headingLevel?: "h1" | "h2";
+}) {
+  const Heading = headingLevel;
   const [activeCategory, setActiveCategory] = useState(skillCategories[0].key);
   const [inView, setInView] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -113,9 +118,9 @@ export default function SkillsSnapshot() {
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-bold text-heading">
+          <Heading className="text-3xl sm:text-4xl font-bold text-heading">
             Skills &amp; Expertise
-          </h2>
+          </Heading>
           <p className="mt-3 text-muted max-w-2xl mx-auto">
             A snapshot of the technologies and tools I use to design, build, and
             ship modern web applications.

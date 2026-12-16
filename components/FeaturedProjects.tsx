@@ -14,12 +14,15 @@ type Project = (typeof projects)[number];
 type Props = {
   title?: string;
   showViewAllLink?: boolean;
+  headingLevel?: "h1" | "h2";
 };
 
 export default function FeaturedProjects({
   title = "Featured Projects",
   showViewAllLink = true,
+  headingLevel = "h2",
 }: Props) {
+  const Heading = headingLevel;
   const [activeFilter, setActiveFilter] = useState<Filter>("All");
 
   const filtered = useMemo(
@@ -48,9 +51,9 @@ export default function FeaturedProjects({
               <Sparkles className="h-3.5 w-3.5" />
               Portfolio
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold text-heading">
+            <Heading className="text-3xl sm:text-4xl font-bold text-heading">
               {title}
-            </h2>
+            </Heading>
             <p className="mt-3 max-w-xl text-muted">
               A selection of projects showcasing full-stack systems, frontend
               craft, and real-world product thinking.
