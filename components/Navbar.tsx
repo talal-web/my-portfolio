@@ -55,6 +55,15 @@ export default function Navbar() {
               </Link>
             </li>
           ))}
+          <li>
+            <a
+              href="/Talal-Malik-CV.pdf"
+              download="Talal-Malik-CV.pdf"
+              className="rounded-lg border border-primary px-4 py-1.5 text-sm font-semibold text-primary transition hover:bg-primary hover:text-white"
+            >
+              CV
+            </a>
+          </li>
         </ul>
 
         {/* Mobile menu toggle */}
@@ -71,6 +80,9 @@ function MobileMenu({ pathname }: { pathname: string }) {
   return (
     <div className="md:hidden">
       <button
+        type="button"
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
         onClick={() => setOpen(!open)}
         className="text-heading text-2xl focus:outline-none"
       >
@@ -92,6 +104,16 @@ function MobileMenu({ pathname }: { pathname: string }) {
               </Link>
             </li>
           ))}
+          <li>
+            <a
+              href="/Talal-Malik-CV.pdf"
+              download="Talal-Malik-CV.pdf"
+              onClick={() => setOpen(false)}
+              className="block px-4 py-2 font-semibold text-primary hover:bg-primary hover:text-white rounded-md"
+            >
+              Download CV
+            </a>
+          </li>
         </ul>
       )}
     </div>
