@@ -1,4 +1,18 @@
-export const projects = [
+export type Project = {
+  id: number;
+  name: string;
+  slug: string;
+  category: "Full Stack" | "Frontend" | "AI" | "Tools";
+  description: string;
+  longDescription: string;
+  tech: string[];
+  thumbnail: string;
+  images: string[];
+  githubUrl: string;
+  liveUrl?: string; // add a deployed URL to show a "Live Demo" button
+};
+
+export const projects: Project[] = [
   {
     id: 1,
     name: "Security Management System",
@@ -42,11 +56,11 @@ export const projects = [
     longDescription:
       "The College Management System is a full-stack web application designed to streamline academic and administrative processes within educational institutions. It enables efficient management of students, faculty, assignments, events, and academic records through a centralized platform. The system includes secure authentication, role-based access control, and a responsive dashboard for administrators. Built using modern technologies like Next.js and TypeScript, the platform ensures scalability, performance, and a seamless user experience across devices.",
     tech: [
-      "Next.js ",
-      "TypeScript ",
-      "Tailwind CSS ",
-      "Node.js ",
-      "Express.js ",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
     ],
     thumbnail: "/projects/college/college-main.jpg",
     images: [
@@ -71,7 +85,7 @@ export const projects = [
       "A responsive Amazon-inspired e-commerce frontend with modern UI components.",
     longDescription:
       "The E-Commerce Platform is a responsive web application inspired by Amazon's user interface and layout. It features a dynamic homepage, product listings, shopping cart interface, and a fully responsive navigation system. The project focuses on clean UI design, structured layouts, and mobile-first responsiveness using Bootstrap. This project demonstrates strong front-end development fundamentals, layout structuring, and user interface design principles.",
-    tech: ["HTML ", "CSS ", "Bootstrap "],
+    tech: ["HTML", "CSS", "Bootstrap"],
     thumbnail: "/projects/ecommerce/ecommerce-main.jpg",
     images: [
       "/projects/ecommerce/ecommerce-1.jpg",
@@ -90,7 +104,7 @@ export const projects = [
       "A modern and responsive hotel website with booking interface and gallery.",
     longDescription:
       "The Hotel Website is a modern and fully responsive web application designed to showcase a luxury hotel brand. It includes an interactive homepage, room listings, amenities section, image gallery, and a booking interface. The design emphasizes user experience, clean layouts, and visual appeal. Built with Next.js, Tailwind CSS, and React, the project highlights responsive design principles, interactive UI components, and structured front-end architecture suitable for hospitality businesses.",
-    tech: ["Next.js ", "Tailwind CSS ", "TypeScript"],
+    tech: ["Next.js", "Tailwind CSS", "TypeScript"],
     thumbnail: "/projects/hotel/hotel-main.jpg",
     images: [
       "/projects/hotel/hotel-1.jpg",
